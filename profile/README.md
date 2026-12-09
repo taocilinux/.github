@@ -13,7 +13,6 @@ Formerly Kiln GNU/Linux (renamed December 2026).
 
 ### Projects
 
-- [Taoci GNU/Linux](https://github.com/taocilinux/taoci-gnu-linux) — Debian-based Linux distribution.
-- [GlazeDE](https://github.com/taocilinux/GlazeDE) — A Rust and GTK4 Wayland desktop.
-- [Glaze Mobile](https://github.com/taocilinux/Glaze-mobile) *(Early WIP)* — A GNU/Linux mobile shell made in Rust
-- [TilesDE](https://github.com/taocilinux/TilesDE) *(Early WIP)* — A Qt6/QML Windows Phone style mobile shell for GNU/Linux.
+- [Taoci GNU/Linux](https://github.com/taocilinux/taoci-gnu-linux), the distro, based on Debian testing.
+- [GlazeDE](https://github.com/taocilinux/GlazeDE), the Rust and GTK4 Wayland desktop.
+- [TilesDE](https://github.com/taocilinux/TilesDE) (early WIP), a Windows Phone style mobile shell for GNU/Linux in Qt6/QML.
